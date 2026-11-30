@@ -182,22 +182,14 @@ python -m pip install pytest
 
 ### 3. Run the Game
 
-For the enhanced desktop game:
+From the repository root, run the command for your edition.
 
-```powershell
-python MATHRONAUTS.py
-```
+| Edition | Command |
+|---|---|
+| Enhanced desktop | `python MATHRONAUTS.py` |
+| Original 2023 desktop | `python "U11-Final CPT.py"` |
 
-To run the preserved original game instead:
-
-```powershell
-python "U11-Final CPT.py"
-```
-
-The original entry point retains its historical file and audio assumptions.
-The enhanced launcher skips the inherited background-music asset if it cannot
-be decoded. Install the pinned requirements: the similarly named PyPI
-`pgzhelper` package is not the Actor helper used by this project.
+Install the pinned dependencies from [requirements-desktop.txt](requirements-desktop.txt). The original entry point relies on its historical audio files. The enhanced launcher can skip undecodable background music.
 
 ## Technical Implementation
 
