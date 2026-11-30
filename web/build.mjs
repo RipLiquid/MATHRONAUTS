@@ -1,0 +1,16 @@
+import { mkdir, copyFile, access } from 'node:fs/promises';
+import { fileURLToPath } from 'node:url';
+import path from 'node:path';
+const root = path.dirname(fileURLToPath(import.meta.url));
+const dist = path.join(root, 'dist');
+const files = ['index.html', 'styles.css', 'game.mjs', 'core.mjs'];
+const art = ['space', 'spaceship4', 'mothership1', 'meteor1', 'meteor2', 'meteor3', 'meteor4', 'bullet', 'explosion1'];
+const sounds = ['bullet_shot', 'meteor_explosion', 'heart_lost', 'game_over'];
+const copies = files.map(name => [path.join(root, name), path.join(dist, name)]);
+for (const name of art) copies.push([path.join(root, '..', 'images', `${name}.png`), path.join(dist, 'assets', `${name}.png`)]);
+for (const name of sounds) copies.push([path.join(root, '..', 'sounds', `${name}.wav`), path.join(dist, 'assets', `${name}.wav`)]);
+copies.push([path.join(root, '..', 'fonts', 'gameria.ttf'), path.join(dist, 'assets', 'gameria.ttf')]);
+for (const [source] of copies) await access(source);
+await mkdir(path.join(dist, 'assets'), { recursive: true });
+for (const [source, target] of copies) await copyFile(source, target);
+console.log(`Browser game built: ${copies.length} files in ${dist}`);

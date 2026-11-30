@@ -4,6 +4,17 @@ MATHRONAUTS is an educational space-shooter game where players solve arithmetic 
 
 Originally developed in Python for a 2023 ICS3U Computer Science final project, it now includes an enhanced desktop launcher, native iOS and Android apps, and an optional AWS leaderboard on desktop.
 
+## Play in a browser
+
+The [browser edition](web/README.md) lets visitors play Arcade and ten-question
+Practice rounds with a keyboard, mouse or touchscreen. It uses the original
+artwork, offers three difficulties, and saves learning progress in the browser.
+Players need no Python installation or game download.
+
+The website is ready for GitHub Pages; the repository owner must publish it
+using the [website publishing instructions](web/README.md#publish-on-github-pages).
+Until then, developers can preview it locally with Node.js.
+
 ## Play on Windows
 
 **Double-click `Play-MATHRONAUTS.cmd`.** It sets up Python 3.12 if needed,
@@ -23,6 +34,7 @@ logs and updates. Manual setup for developers and other platforms is below.
 
 | Platform | Technologies | Location | Features |
 |---|---|---|---|
+| Browser | HTML, CSS, JavaScript Canvas | [Web game](web/README.md) | Arcade, untimed Practice, touch controls and browser-local progress |
 | Desktop | Python, Pygame Zero | Repository root | Five arithmetic stages |
 | Desktop enhanced | Python, Pygame Zero | [Optional launcher](desktop/README.md) | Difficulty, practice, review, local statistics and optional AWS leaderboard |
 | iOS | Swift, SwiftUI, SpriteKit | [iOS app](mobile/ios/README.md) | Five stages, difficulty, offline practice and statistics |

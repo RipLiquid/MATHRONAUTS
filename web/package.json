@@ -1,0 +1,6 @@
+{
+  "name": "mathronauts-browser",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test core.test.mjs", "build": "node build.mjs", "start": "node serve.mjs" }
+}

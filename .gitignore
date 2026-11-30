@@ -16,3 +16,4 @@ mobile/android/local.properties
 local_data/
 scores_list
 desktop-test-artifacts/
+web/dist/
