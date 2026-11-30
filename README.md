@@ -12,18 +12,10 @@ Use the [local preview instructions](web/README.md#local-preview) to play from a
 
 ## Play on Windows
 
-**Double-click `Play-MATHRONAUTS.cmd`.** It sets up Python 3.12 if needed,
-installs pip and the game dependencies in a private environment, and starts
-the game. No Git, VS Code or manual environment activation is needed.
+- [Download the game ZIP](https://github.com/RipLiquid/MATHRONAUTS/archive/refs/heads/main.zip), extract it, and double-click `Play-MATHRONAUTS.cmd`.
+- [Download just the launcher](https://github.com/RipLiquid/MATHRONAUTS/raw/refs/heads/main/Play-MATHRONAUTS.cmd), save it as a `.cmd` file, and double-click it to download and start the game.
 
-- **Download the full game:** [Download ZIP](https://github.com/RipLiquid/MATHRONAUTS/archive/refs/heads/main.zip), extract it, then double-click `Play-MATHRONAUTS.cmd`.
-- **Download just the launcher:** save [Play-MATHRONAUTS.cmd](https://github.com/RipLiquid/MATHRONAUTS/raw/refs/heads/main/Play-MATHRONAUTS.cmd) as a `.cmd` file and double-click it. It downloads the game for you.
-
-The first launch needs internet and can take a few minutes. Later launches reuse
-the installed setup and ordinary gameplay works offline. Supports Windows 10/11
-on 64-bit Intel/AMD PCs. Windows or organization policy may require approval to
-run a downloaded file. See the [setup guide](scripts/README.md) for details,
-logs and updates. Manual setup for developers and other platforms is below.
+The first run needs internet access and may take a few minutes. Later runs reuse the setup. See the [Windows launcher guide](scripts/README.md) for Windows 10/11 requirements and troubleshooting.
 
 ## Versions
 
