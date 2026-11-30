@@ -2,7 +2,7 @@
 
 MATHRONAUTS is an educational space-shooter game where players solve arithmetic problems by shooting the meteor containing the correct answer.
 
-Originally developed in Python for a 2023 ICS3U Computer Science final project, it now includes an enhanced desktop launcher, native iOS and Android apps, and an optional AWS leaderboard on desktop.
+Originally developed in Python for a 2023 ICS3U Computer Science final project, it now includes an enhanced desktop launcher, native iOS and Android apps, and an optional AWS leaderboard in the enhanced desktop edition.
 
 ## Play in a browser
 
@@ -61,21 +61,9 @@ See the [desktop extension guide](desktop/README.md).
 
 ## Optional online leaderboard
 
-The enhanced desktop menu includes **Online leaderboard** for the selected
-difficulty. After a completed Arcade round, choose **Submit score**, enter a
-3–16 character nickname, and submit. The top ten scores are ranked separately
-for Easy, Normal and Hard. Practice scores stay local.
+The [enhanced desktop edition](desktop/README.md) supports online rankings for Easy, Normal, and Hard. After completing an Arcade round, choose **Submit score** and enter a 3–16 character nickname. Each difficulty has its own top 10, and Practice scores stay local.
 
-Requests run in the background with a five-second network timeout. Gameplay and
-local progress work without a connection; no account or AWS credentials are
-needed to play. Only opening rankings or explicitly submitting a score contacts
-the service. Submissions store the nickname, difficulty, score and a server
-timestamp in DynamoDB through an AWS Lambda HTTPS endpoint.
-
-This is a small demo leaderboard: scores are client-submitted, nicknames are
-not unique accounts, and each submitted round is a separate entry. AWS usage
-is subject to the owner's account allowances and credits. Native mobile
-leaderboards are not implemented yet. See the [AWS setup and API](aws/leaderboard/README.md).
+The game contacts AWS only when you open rankings or submit a score. It stores the nickname, difficulty, score, and server timestamp. The original desktop, browser, and native mobile editions use local scores. See the [AWS setup and API](aws/leaderboard/README.md).
 
 ## Overview
 
