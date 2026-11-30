@@ -32,15 +32,15 @@ logs and updates. Manual setup for developers and other platforms is below.
 
 ## Versions
 
-| Platform | Technologies | Location | Features |
-|---|---|---|---|
-| Browser | HTML, CSS, JavaScript Canvas | [Web game](web/README.md) | Arcade, untimed Practice, touch controls and browser-local progress |
-| Desktop | Python, Pygame Zero | Repository root | Five arithmetic stages |
-| Desktop enhanced | Python, Pygame Zero | [Optional launcher](desktop/README.md) | Difficulty, practice, review, local statistics and optional AWS leaderboard |
-| iOS | Swift, SwiftUI, SpriteKit | [iOS app](mobile/ios/README.md) | Five stages, difficulty, offline practice and statistics |
-| Android | Kotlin, Android Canvas | [Android app](mobile/android/README.md) | Five stages, difficulty, offline practice and statistics |
+| Edition | Guide |
+|---|---|
+| Browser | [Browser edition](web/README.md) |
+| Original desktop | [Manual installation](#manual-installation) |
+| Enhanced desktop | [Desktop launcher](desktop/README.md) |
+| iOS | [iOS app](mobile/ios/README.md) |
+| Android | [Android app](mobile/android/README.md) |
 
-See the **[mobile setup guide](mobile/README.md)** for build instructions, requirements, and downloading mobile build artifacts.
+See the [mobile setup guide](mobile/README.md) for build requirements and downloadable artifacts.
 
 ## Gameplay
 
