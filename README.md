@@ -31,20 +31,9 @@ See the [mobile setup guide](mobile/README.md) for build requirements and downlo
 
 ## Gameplay
 
-Solve each question and fire at the correct answer meteor before the wave reaches your defense line.
+Solve each arithmetic question and shoot the meteor with the correct answer before it reaches your defense line. Correct answers earn 10 points. You start with three lives and lose one for a wrong answer or a missed wave.
 
-- Earn **10 points** for each correct answer.
-- Start with **three lives**.
-- Lose a life for an incorrect answer or a wave reaching the defense line.
-- Progress through **addition, subtraction, multiplication, division, and mixed operations**.
-
-Both mobile apps also offer **Easy, Normal, and Hard** difficulty and an untimed
-**Practice Mode** with operation selection, ten-question results, answer review,
-and learning statistics saved on the device. See the [mobile guide](mobile/README.md).
-
-The original **`U11-Final CPT.py` stays unchanged**. Run **`python MATHRONAUTS.py`**
-to enable the same offline learning features through a separate Pygame launcher.
-See the [desktop extension guide](desktop/README.md).
+The [enhanced desktop](desktop/README.md) and [mobile editions](mobile/README.md) add difficulty levels, untimed Practice, answer review, and local statistics.
 
 ## Optional online leaderboard
 
@@ -64,14 +53,6 @@ not unique accounts, and each submitted round is a separate entry. AWS usage
 is subject to the owner's account allowances and credits. Native mobile
 leaderboards are not implemented yet. See the [AWS setup and API](aws/leaderboard/README.md).
 
-## Overview
-
-A math question appears on the screen while four meteors, each containing a possible answer, move toward the player's mothership.
-
-The player must solve the problem, identify the meteor containing the correct answer, and destroy it before the meteors reach the mothership.
-
-Correct answers increase the player's score and progress the game. Incorrect answers result in the loss of a life.
-
 ## Levels
 
 MATHRONAUTS progresses through five stages of increasing variety:
@@ -85,25 +66,6 @@ MATHRONAUTS progresses through five stages of increasing variety:
 | 5     | Mixed Operations |
 
 The final level randomly generates questions using all four arithmetic operations.
-
-## Features
-
-* Randomly generated math problems
-* Multiple-choice answers displayed on moving meteors
-* Player-controlled spaceship
-* Mouse-controlled aiming and shooting
-* Three-life health system
-* Addition, subtraction, multiplication, and division
-* Progressive level system
-* Score and high-score tracking
-* Persistent score storage
-* Explosion and damage animations
-* Background music and sound effects
-* Randomized answer positions
-* Custom selection-sort implementation for the high-score leaderboard
-* Automated testing with Pytest
-* Continuous Integration with GitHub Actions
-* Optional desktop leaderboard with AWS Lambda and DynamoDB
 
 ## Controls
 
