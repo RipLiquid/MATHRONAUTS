@@ -201,37 +201,9 @@ be decoded. Install the pinned requirements: the similarly named PyPI
 
 ## Technical Implementation
 
-### Dynamic Question Generation
+The game generates a correct answer and three distractors for each wave, using whole-number answers for division. A projectile collision checks the meteor's answer, updates the score or lives, and advances play. The original desktop game uses selection sort to rank locally saved scores.
 
-Questions are generated at runtime according to the player's current level. The game calculates the correct answer alongside three randomly generated incorrect answers and assigns them to different meteors.
-
-Division problems are generated so that their results are whole numbers.
-
-### Collision Detection
-
-The game detects collisions between bullets and meteors. When a meteor is hit, its assigned value is compared with the correct answer to the current math problem.
-
-A correct hit increases the player's score and generates a new problem. An incorrect hit reduces the player's remaining lives.
-
-### Level Progression
-
-The game tracks successfully completed questions and advances the player through increasingly varied mathematical operations:
-
-```text
-Addition
-   |
-Subtraction
-   |
-Multiplication
-   |
-Division
-   |
-Mixed Operations
-```
-
-### High-Score System
-
-Scores are stored locally and loaded when the game starts. A custom selection-sort implementation sorts previous scores in descending order, allowing the highest scores to be displayed on the game-over screen.
+See the [desktop](desktop/README.md), [browser](web/README.md), and [mobile](mobile/README.md) guides for each platform's implementation and setup.
 
 ## Testing and Continuous Integration
 
