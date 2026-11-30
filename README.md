@@ -235,39 +235,16 @@ Scores are stored locally and loaded when the game starts. A custom selection-so
 
 ## Testing and Continuous Integration
 
-Run the offline checks from the repository root:
+Run the offline Python tests and desktop smoke check from the repository root.
 
 ```powershell
 python -m pytest tests/ -v
 python MATHRONAUTS.py --smoke-test desktop-test-artifacts
 ```
 
-The Python suite covers arithmetic, progression, local persistence, leaderboard
-request/response handling, network failures and optional UI transitions. These
-tests simulate network responses and do not need AWS. The desktop smoke check
-loads the preserved game and exercises actual projectile collisions, a full
-Practice round, results, statistics and storage reset, then saves screenshots.
+Use `python -m desktop.check_leaderboard` separately to check the live AWS rankings. It reads scores without submitting any.
 
-Check the deployed AWS connection separately:
-
-```powershell
-python -m desktop.check_leaderboard
-```
-
-This reads all three difficulty rankings and validates their response structure
-and ordering. It never inserts test scores or deletes entries. Availability of
-the live service is required for this check; ordinary gameplay remains offline.
-
-GitHub Actions runs Python tests, desktop smoke, a separate **AWS Leaderboard
-Connection** check, Android tests/builds, and iOS tests/simulator builds for pull
-requests into `main` and pushes to `main`. The Python workflow also supports
-manual runs. CI does not deploy the Lambda source or replace manual playtesting.
-See the [desktop](desktop/README.md) and [mobile](mobile/README.md) guides.
-
-The **Windows One-Click Setup** job checks the standalone launcher's source and
-setup branches, installs the real desktop dependencies in a private environment,
-and runs the game smoke test from both an extracted checkout and a standalone
-download. It also verifies that a repeated launch reuses the completed setup.
+GitHub Actions runs the [Python and Windows checks](.github/workflows/ci.yml), [browser build](.github/workflows/web.yml), [Android tests](.github/workflows/android-ci.yml), and [iOS tests](.github/workflows/ios-ci.yml).
 
 ## Learning Outcomes
 
