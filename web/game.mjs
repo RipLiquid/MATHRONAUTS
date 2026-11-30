@@ -127,7 +127,7 @@ function frame(time) {
   drawImage('mothership1', -115, h * .44 - 105, 260, 260, .8);
   drawImage('spaceship4', w * .12 - 38, h * .52 - 38, 76);
   if (playing) {
-    ctx.strokeStyle = '#6adbe05a'; ctx.setLineDash([4, 9]); ctx.beginPath(); ctx.moveTo(w * .17, 240); ctx.lineTo(w * .17, h - 135); ctx.stroke(); ctx.setLineDash([]);
+    ctx.strokeStyle = '#6492FF5A'; ctx.setLineDash([4, 9]); ctx.beginPath(); ctx.moveTo(w * .17, 240); ctx.lineTo(w * .17, h - 135); ctx.stroke(); ctx.setLineDash([]);
     if (screen === 'play') {
       if (shot) { shot.t += dt; if (shot.t >= .3) impact(); }
       else if (!session.practice) { waveX -= speeds[session.difficulty] / 1200 * dt; if (waveX <= .17) { session.expire(session.question.id); $('feedback').textContent = 'Wave passed the defense line. Shield lost.'; sound('heart_lost'); update(); } }
@@ -137,9 +137,9 @@ function frame(time) {
         if (!session.available.includes(answer)) return; const m = meteor(i), size = w < 600 ? 66 : 78;
         if (!drawImage(`meteor${i + 1}`, m.x - size / 2, m.y - size / 2, size)) { ctx.fillStyle = '#556079'; ctx.beginPath(); ctx.arc(m.x, m.y, size / 2, 0, Math.PI * 2); ctx.fill(); }
         ctx.font = `750 ${w < 600 ? 20 : 24}px system-ui`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineWidth = 5; ctx.strokeStyle = '#10182a'; ctx.strokeText(answer, m.x, m.y); ctx.fillStyle = '#fff'; ctx.fillText(answer, m.x, m.y);
-        ctx.font = '12px system-ui'; ctx.fillStyle = '#91e6ef'; ctx.fillText(i + 1, m.x, m.y + size / 2 + 10);
+        ctx.font = '12px system-ui'; ctx.fillStyle = '#6492FF'; ctx.fillText(i + 1, m.x, m.y + size / 2 + 10);
       });
-      if (shot) { const target = meteor(shot.i), p = shot.t / .3, sx = w * .16, sy = h * .52; ctx.strokeStyle = '#ffcd86'; ctx.lineWidth = 4; ctx.beginPath(); ctx.moveTo(sx + (target.x - sx) * Math.max(0, p - .12), sy + (target.y - sy) * Math.max(0, p - .12)); ctx.lineTo(sx + (target.x - sx) * p, sy + (target.y - sy) * p); ctx.stroke(); }
+      if (shot) { const target = meteor(shot.i), p = shot.t / .3, sx = w * .16, sy = h * .52; ctx.strokeStyle = '#6492FF'; ctx.lineWidth = 4; ctx.beginPath(); ctx.moveTo(sx + (target.x - sx) * Math.max(0, p - .12), sy + (target.y - sy) * Math.max(0, p - .12)); ctx.lineTo(sx + (target.x - sx) * p, sy + (target.y - sy) * p); ctx.stroke(); }
     }
   } else if (screen === 'menu') {
     drawImage('meteor1', w * .5, h * .8, 100, 100, .4); drawImage('meteor3', w * .32, h * .15, 52, 52, .3);
