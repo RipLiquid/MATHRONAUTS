@@ -16,6 +16,8 @@ jobs:
         working-directory: mobile/android
     steps:
       - uses: actions/checkout@v7
+      - name: Test emulator readiness handling
+        run: bash ../../.github/scripts/test-prepare-android-emulator.sh
       - uses: actions/setup-java@v6
         with:
           distribution: temurin
